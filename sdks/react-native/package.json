@@ -1,0 +1,39 @@
+{
+  "name": "@stellar-mobile-kit/react-native",
+  "version": "0.1.0",
+  "description": "React Native SDK for Stellar wallet connections — iOS & Android",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  },
+  "dependencies": {
+    "@smk/types": "workspace:*",
+    "@smk/sep7": "workspace:*",
+    "@smk/wallets": "workspace:*",
+    "@smk/walletconnect": "workspace:*",
+    "@smk/qr": "workspace:*",
+    "@walletconnect/sign-client": "^2.13.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "react": "^18.2.0",
+    "react-native": "^0.73.0",
+    "typescript": "^5.3.0"
+  }
+}

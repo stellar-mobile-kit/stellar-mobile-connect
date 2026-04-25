@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": ["ES2022"],
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "outDir": "./dist",
+    "rootDir": "./",
+    "baseUrl": ".",
+    "paths": {
+      "@smk/types": ["./packages/types/src"],
+      "@smk/sep7": ["./packages/sep7/src"],
+      "@smk/wallets": ["./packages/wallets/src"],
+      "@smk/walletconnect": ["./packages/walletconnect/src"],
+      "@smk/qr": ["./packages/qr/src"],
+      "@stellar-mobile-kit/react-native": ["./sdks/react-native/src"]
+    }
+  },
+  "exclude": ["node_modules", "dist", "build", ".turbo", "coverage"]
+}

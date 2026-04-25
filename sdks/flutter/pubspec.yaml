@@ -1,0 +1,19 @@
+name: stellar_mobile_kit
+description: Flutter SDK for Stellar wallet connections — iOS & Android
+version: 0.1.0
+homepage: https://github.com/anomalyco/stellar-mobile-kit
+repository: https://github.com/anomalyco/stellar-mobile-kit
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter: true
